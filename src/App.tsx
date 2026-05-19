@@ -109,7 +109,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img 
-              src="/src/assets/images/farmacia_erp_logo_1779213183710.png" 
+              src="/images/farmacia_erp_logo.png" 
               alt="FARMACIA ERP Logo" 
               className="w-12 h-12 object-contain"
               onError={(e) => {
@@ -209,7 +209,7 @@ export default function App() {
           >
             <div className="absolute -inset-4 bg-primary/10 rounded-[3rem] blur-2xl" />
             <img 
-              src="/src/assets/images/pharmacy_dashboard_hero_1779212762824.png" 
+              src="/images/pharmacy_hero.png" 
               alt="Pharmacy ERP Dashboard" 
               className="relative w-full rounded-[2.5rem] shadow-2xl border border-white/50 object-cover aspect-video"
             />
@@ -413,7 +413,7 @@ export default function App() {
             <div className="relative">
               <div className="absolute -inset-10 bg-indigo-500/5 rounded-full blur-[100px]" />
               <img 
-                src="/src/assets/images/sunat_billing_digital_1779212860582.png" 
+                src="/images/sunat_billing.png" 
                 alt="SUNAT Electronic Billing" 
                 className="relative rounded-[3rem] shadow-2xl border-8 border-slate-50"
               />
@@ -497,7 +497,7 @@ export default function App() {
           <div className="col-span-1 md:col-span-2 space-y-8">
             <div className="flex items-center gap-3">
               <img 
-                src="/src/assets/images/farmacia_erp_logo_1779213183710.png" 
+                src="/images/farmacia_erp_logo.png" 
                 alt="FARMACIA ERP Logo" 
                 className="w-12 h-12 object-contain"
                 onError={(e) => {
