@@ -1,0 +1,6 @@
+{
+  "name": "FARMACIA ERP - Software para Farmacias",
+  "description": "Una plataforma integral para la gestión de farmacias, inventarios, ventas y facturación electrónica SUNAT en Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
