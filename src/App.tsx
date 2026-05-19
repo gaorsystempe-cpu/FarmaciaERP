@@ -35,6 +35,11 @@ import {
 } from 'lucide-react';
 import { cn } from './lib/utils';
 
+// --- Assets ---
+import logoImg from './assets/images/farmacia_erp_logo.png';
+import heroImg from './assets/images/pharmacy_hero.png';
+import billingImg from './assets/images/sunat_billing.png';
+
 // --- Types ---
 interface ModuleProps {
   icon: React.ReactNode;
@@ -109,17 +114,15 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img 
-              src="/images/farmacia_erp_logo.png" 
+              src={logoImg} 
               alt="FARMACIA ERP Logo" 
               className="w-12 h-12 object-contain"
-              onError={(e) => {
-                // Fallback to stylized text if logo fails to load
-                e.currentTarget.style.display = 'none';
-                e.currentTarget.nextElementSibling?.classList.remove('hidden');
-              }}
             />
             <div className="hidden w-10 h-10 bg-linear-to-tr from-primary to-teal rounded-lg flex items-center justify-center font-display font-bold text-white italic">FP</div>
-            <span className="text-xl font-display font-bold tracking-tight text-slate-900">FARMACIA <span className="text-teal">ERP</span></span>
+            <span className="text-xl font-display font-bold tracking-tight text-slate-900 leading-tight">
+              FARMACIA <span className="text-teal">ERP</span>
+              <span className="block text-[10px] uppercase tracking-widest text-slate-400 font-bold">Sistema para Farmacias</span>
+            </span>
           </div>
 
           <div className="hidden md:flex items-center gap-8 text-slate-600">
@@ -209,7 +212,7 @@ export default function App() {
           >
             <div className="absolute -inset-4 bg-primary/10 rounded-[3rem] blur-2xl" />
             <img 
-              src="/images/pharmacy_hero.png" 
+              src={heroImg} 
               alt="Pharmacy ERP Dashboard" 
               className="relative w-full rounded-[2.5rem] shadow-2xl border border-white/50 object-cover aspect-video"
             />
@@ -413,7 +416,7 @@ export default function App() {
             <div className="relative">
               <div className="absolute -inset-10 bg-indigo-500/5 rounded-full blur-[100px]" />
               <img 
-                src="/images/sunat_billing.png" 
+                src={billingImg} 
                 alt="SUNAT Electronic Billing" 
                 className="relative rounded-[3rem] shadow-2xl border-8 border-slate-50"
               />
@@ -497,16 +500,15 @@ export default function App() {
           <div className="col-span-1 md:col-span-2 space-y-8">
             <div className="flex items-center gap-3">
               <img 
-                src="/images/farmacia_erp_logo.png" 
+                src={logoImg} 
                 alt="FARMACIA ERP Logo" 
                 className="w-12 h-12 object-contain"
-                onError={(e) => {
-                  e.currentTarget.style.display = 'none';
-                  e.currentTarget.nextElementSibling?.classList.remove('hidden');
-                }}
               />
               <div className="hidden w-12 h-12 bg-primary rounded-2xl flex items-center justify-center font-display font-bold text-white text-xl">FP</div>
-              <span className="text-2xl font-display font-black text-slate-900 tracking-tight">FARMACIA <span className="text-teal font-extrabold">ERP</span></span>
+              <span className="text-2xl font-display font-black text-slate-900 tracking-tight leading-tight">
+                FARMACIA <span className="text-teal font-extrabold">ERP</span>
+                <span className="block text-xs uppercase tracking-[0.2em] text-slate-400 font-bold mt-1">Sistema para Farmacias</span>
+              </span>
             </div>
             <p className="text-lg text-slate-500 max-w-md leading-relaxed">
               La plataforma de gestión farmacéutica líder en el mercado peruano. Potenciada por la robustez de Odoo v17 y la agilidad de la nube.
